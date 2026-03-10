@@ -1,0 +1,369 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B4AEA287-1758-438F-99F5-CC2A2CA4F63B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>FINAL_PROJECT_Gonato_Buenbrazo</RootNamespace>
+    <AssemblyName>FINAL_PROJECT_Gonato_Buenbrazo</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="GAME CLASSES\CAR_OBSTACLE_TOP.cs" />
+    <Compile Include="GAME CLASSES\COINS_TOP.cs" />
+    <Compile Include="FORMS\AccountCreatedSuccessPopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\AccountCreatedSuccessPopup.Designer.cs">
+      <DependentUpon>AccountCreatedSuccessPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GAME CLASSES\CAR_OBSTACLE_SIDE.cs" />
+    <Compile Include="GAME CLASSES\COINS_SIDE.cs" />
+    <Compile Include="GAME CLASSES\LIVES.cs" />
+    <Compile Include="GAME CLASSES\SCORE.cs" />
+    <Compile Include="GAME CLASSES\ROAD_MOVE_SIDE.cs" />
+    <Compile Include="GAME CLASSES\SIDE_CAR_CONTROL.cs" />
+    <Compile Include="GAME CLASSES\GAME.cs" />
+    <Compile Include="GAME FORM\SideView_GAME.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GAME FORM\SideView_GAME.Designer.cs">
+      <DependentUpon>SideView_GAME.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\GameIntroLoad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\GameIntroLoad.Designer.cs">
+      <DependentUpon>GameIntroLoad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\PerspectiveSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\PerspectiveSelection.Designer.cs">
+      <DependentUpon>PerspectiveSelection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\SignUP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\SignUP.Designer.cs">
+      <DependentUpon>SignUP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\LoadingScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\LoadingScreen.Designer.cs">
+      <DependentUpon>LoadingScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\HomeScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\HomeScreen.Designer.cs">
+      <DependentUpon>HomeScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GAME CLASSES\LOGIN_ADMIN.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="FORMS\StartGameSide_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\StartGameSide_View.Designer.cs">
+      <DependentUpon>StartGameSide_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\StartGameTop_Down.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\StartGameTop_Down.Designer.cs">
+      <DependentUpon>StartGameTop_Down.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GAME CLASSES\TOP_CAR_CONTROL.cs" />
+    <Compile Include="GAME FORM\TopDown_GAME.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GAME FORM\TopDown_GAME.Designer.cs">
+      <DependentUpon>TopDown_GAME.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GAME CLASSES\ROAD_MOVE_TOP.cs" />
+    <EmbeddedResource Include="FORMS\AccountCreatedSuccessPopup.resx">
+      <DependentUpon>AccountCreatedSuccessPopup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GAME FORM\SideView_GAME.resx">
+      <DependentUpon>SideView_GAME.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\GameIntroLoad.resx">
+      <DependentUpon>GameIntroLoad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\LoadingScreen.resx">
+      <DependentUpon>LoadingScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\HomeScreen.resx">
+      <DependentUpon>HomeScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\PerspectiveSelection.resx">
+      <DependentUpon>PerspectiveSelection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="FORMS\SignUP.resx">
+      <DependentUpon>SignUP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\StartGameSide_View.resx">
+      <DependentUpon>StartGameSide_View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\StartGameTop_Down.resx">
+      <DependentUpon>StartGameTop_Down.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GAME FORM\TopDown_GAME.resx">
+      <DependentUpon>TopDown_GAME.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6515c345492823.5607a541b96c3 %281%29.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4f165c118604895.608c383dce0a7.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4f165c118604895.608c383dce0a7.gif.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4f165c118604895.608c383dce0a7.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ve31958yzapa1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tumblr_465407f7d0fd640cf6aa6d82a0c0884b_f93d8b93_1280.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cropped.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tumblr_f9345257daa6b1a70c333cb99ed6d7cd_ba219b0b_1280.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\842d1a106335807.5f8dd44c5c2c1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\33750286337839.5d961d6d0e074.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aee367136789217.620026c3c39a3.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cropped1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sunset-16-bit-pixel-art-landscape-wallpaper-preview.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sunset-16-bit-pixel-art-landscape-wallpaper-preview1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\05517ebd2de835de4f408e686a2206c8.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\desktop-wallpaper-cityscape-pixel-art-sunlight-for-imac-27-inch-2560-x-1440-artistic.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pixel-art-8-bit-wallpaper-preview.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\8875_original.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\203acc56829657563e6face811a64b-unscreen.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Studio-Project-unscreen.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RoadScapes.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\speaker.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\soundOn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\soundOff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\soundOn1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\soundOff1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Player.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Truck %282%29.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Car1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\car2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Coin.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RoadScapes1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Obstacle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CityScapeScrolling.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Truck.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Truck %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TruckObstacle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Taxi.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lamp.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Life-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HomeScreen background.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aee367136789217.620026c3c39a31.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CityScape.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\33750286337839.5d961d6d0e0741.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CityScapeScrolling1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\e2bda6143768493.6280ca49290ec.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cropped11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cropped2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aee367136789217.620026c3c39a32.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\33750286337839.5d961d6d0e0742.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Login.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Login.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cropped3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HomeScreen background1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TopCar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Coin1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RoadObs.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CarObs1Top.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CarObs2Top.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TruckTop.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
